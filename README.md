@@ -229,8 +229,6 @@ source venv/bin/activate
 ### Step 3: Install Dependencies
 
 ```bash
-pip install django
-# Or install from requirements.txt if available
 pip install -r requirements.txt
 ```
 
@@ -251,6 +249,38 @@ python manage.py runserver
 ```
 
 The application will be accessible at: **http://127.0.0.1:8000/**
+
+---
+
+## 🐳 Docker Setup
+
+You can run the application in Docker without setting up Python locally.
+
+### Prerequisites
+
+- Docker
+- Docker Compose
+
+### Build and start
+
+```bash
+docker compose up --build
+```
+
+The app will be available at:
+
+- http://localhost:8000
+
+### Stop containers
+
+```bash
+docker compose down
+```
+
+### Optional environment variables
+
+- `DEBUG` (default: `True`)
+- `ALLOWED_HOSTS` (comma-separated, default: `localhost,127.0.0.1`)
 
 ## 📂 Project Structure
 
@@ -531,5 +561,3 @@ For issues, bug reports, or feature requests, please open an issue on GitHub or 
 **GitHub Repository**: https://github.com/loke2006/ecommerce
 
 **Happy Shopping! 🛒**
-
-
